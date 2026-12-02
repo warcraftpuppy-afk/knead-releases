@@ -13,7 +13,7 @@ This page only holds the downloads and their release notes. (The app's source co
 All versions and what changed are under [Releases](https://github.com/warcraftpuppy-afk/knead-releases/releases).
 
 ## Privacy
-Knead checks in once a day with an anonymous id, its version and your Mac type, so its maker can count copies and send updates. Your models never leave your Mac. You can turn the daily check-in off in Settings ▸ About & updates.
+Knead sends nothing about how you use it. When you activate (once), your name, your email if you give one, an anonymous install id and your computer type go to its maker. Knead also looks for updates, which is a plain request to GitHub. Your models never leave your computer.
 
-## Licence
+## License
 Free to use. Your models are yours. © 2026 Always Answerable LLC. The full wording is in the `LICENSE` file inside the app.
