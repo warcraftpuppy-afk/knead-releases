@@ -1,16 +1,36 @@
 # Knead: downloads
 
-Knead is a Mac app for designing things to 3D print: as easy as TinkerCAD, with the stronger tools one click away.
-This page only holds the downloads and their release notes. (The app's source code is not public.)
+**Knead is CAD built for 3D printing, for Mac and Windows.** Point at a face, edge or corner and drag it, or type the size in millimeters. Holes that fit, real screw threads, words, pictures and color, a parts library, and STL, 3MF and STEP export. It is early software, and free to use.
 
-## Download
-**[Download Knead for Mac](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead.dmg)**: one file for every Mac, Intel and Apple chip. Needs a recent macOS.
+This page holds the downloads and their release notes. (The app's source code is not public.)
 
+## Download the newest version
+| Your computer | Download |
+|---|---|
+| **Mac**, Intel or Apple chip (one file for both), with a recent macOS | **[Knead.dmg](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead.dmg)** |
+| **Windows** 10 or 11, 64-bit | **[Knead-Setup.exe](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead-Setup.exe)** |
+| Windows on an ARM processor (the file above works too) | [Knead-Setup-arm64.exe](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead-Setup-arm64.exe) |
+
+What is new: **[the latest release notes](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest)** (all versions are under [Releases](https://github.com/warcraftpuppy-afk/knead-releases/releases)).
+
+## Install on a Mac
 1. Open `Knead.dmg` and drag **Knead** onto **Applications**.
-2. Open Knead. macOS says it cannot verify the app (it is not signed with a paid Apple certificate yet). Click **Done**, then open **System Settings ▸ Privacy & Security**, scroll to "Knead was blocked", click **Open Anyway** and enter your password. After that it opens like any other app.
-3. From then on Knead updates itself: it looks for a new version a little after it opens, downloads it in the background and asks you to restart when it is ready.
+2. Open Knead. macOS says it cannot verify the app, because Knead is not yet signed with a paid Apple certificate. Click **Done** (not "Move to Trash").
+3. Open **System Settings ▸ Privacy & Security**, scroll to "Knead was blocked", click **Open Anyway** and enter your password. After that it opens like any other app.
 
-All versions and what changed are under [Releases](https://github.com/warcraftpuppy-afk/knead-releases/releases).
+## Install on Windows
+1. Open `Knead-Setup.exe`.
+2. Windows says "Windows protected your PC", because Knead is not yet signed with a Windows certificate. Click **More info**, then **Run anyway**.
+3. It installs for you only (no administrator password needed). Open **Knead** from the Start menu.
+
+## The first time you open it
+A card says **Activate Knead**. Type your name (your email too, if you like) and press **Activate**. It needs the internet that one time only. **Not now** works too: a copy that is never activated looks faded after 14 days and becomes read-only after 90, and your models always open and export.
+
+## Updates
+Knead looks for a new version a little after it opens, downloads it in the background and offers **Restart to update**. You do not need to come back here.
+
+## Using Claude with Knead (optional)
+In Knead, open **Settings ▸ Claude**, press **Install in Claude Desktop**, then turn on **Let Claude work in Knead**. Claude shows every change as a preview that you Apply or turn down. After an update whose release notes say so, press **Install in Claude Desktop** again.
 
 ## Privacy
 Knead sends nothing about how you use it. When you activate (once), your name, your email if you give one, an anonymous install id and your computer type go to its maker. Knead also looks for updates, which is a plain request to GitHub. Your models never leave your computer.
