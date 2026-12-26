@@ -35,5 +35,14 @@ In Knead, open **Settings ▸ Claude**, press **Install in Claude Desktop**, the
 ## Privacy
 Knead sends nothing about how you use it. When you activate (once), your name, your email if you give one, an anonymous install id and your computer type go to its maker. Knead also looks for updates, which is a plain request to GitHub. Your models never leave your computer.
 
+## Open source inside Knead
+Knead uses facilities provided by the **Open CASCADE Technology** software (GNU LGPL 2.1 with the OpenCASCADE exception), and other open-source libraries. Each release from 0.7.1 carries the full list with every license (`THIRD_PARTY_NOTICES.md`), also inside the app under **Settings ▸ About & updates ▸ Licenses**.
+
+The complete source of the geometry engine, with how to build it, is attached to each release, and is also here:
+- [engine 1.2.1](https://github.com/warcraftpuppy-afk/replicad/releases/download/engine-1.2.1/Knead-engine-source-1.2.1.tar.gz) (Knead 0.7.1 and later)
+- [engine 1.1.0](https://github.com/warcraftpuppy-afk/replicad/releases/download/engine-1.1.0/Knead-engine-source-1.1.0.tar.gz) (Knead up to 0.7.0)
+
+From 0.7.1 you can replace the engine with your own build: the notices say how.
+
 ## License
 Free to use. Your models are yours. © 2026 Always Answerable LLC. The full wording is in the `LICENSE` file inside the app.
