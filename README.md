@@ -1,6 +1,6 @@
 # Knead: downloads
 
-**Knead is CAD built for 3D printing, for Mac and Windows.** Point at a face, edge or corner and drag it, or type the size in millimeters. Holes that fit, real screw threads, words, pictures and color, a parts library, and STL, 3MF and STEP export. It is early software, and free to use.
+**Knead is CAD built for 3D printing, for Mac and Windows.** Point at a face, edge or corner and drag it, or type the size in millimeters. Push and pull any face, hollow, revolve, sweep and blend shapes. Holes that fit, real screw threads, words, pictures and color, a parts library, and STL, 3MF and STEP export. It is early software, and free to use.
 
 This page holds the downloads and their release notes. (The app's source code is not public.)
 
@@ -8,8 +8,7 @@ This page holds the downloads and their release notes. (The app's source code is
 | Your computer | Download |
 |---|---|
 | **Mac**, Intel or Apple chip (one file for both), with a recent macOS | **[Knead.dmg](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead.dmg)** |
-| **Windows** 10 or 11, 64-bit | **[Knead-Setup.exe](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead-Setup.exe)** |
-| Windows on an ARM processor (the file above works too) | [Knead-Setup-arm64.exe](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead-Setup-arm64.exe) |
+| **Windows** 10 or 11, 64-bit (ARM PCs too) | **[Knead-Setup.exe](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest/download/Knead-Setup.exe)** |
 
 What is new: **[the latest release notes](https://github.com/warcraftpuppy-afk/knead-releases/releases/latest)** (all versions are under [Releases](https://github.com/warcraftpuppy-afk/knead-releases/releases)).
 
@@ -39,7 +38,8 @@ Knead sends nothing about how you use it. When you activate (once), your name, y
 Knead uses facilities provided by the **Open CASCADE Technology** software (GNU LGPL 2.1 with the OpenCASCADE exception), and other open-source libraries. Each release from 0.7.1 carries the full list with every license (`THIRD_PARTY_NOTICES.md`), also inside the app under **Settings ▸ About & updates ▸ Licenses**.
 
 The complete source of the geometry engine, with how to build it, is attached to each release, and is also here:
-- [engine 1.2.1](https://github.com/warcraftpuppy-afk/replicad/releases/download/engine-1.2.1/Knead-engine-source-1.2.1.tar.gz) (Knead 0.7.1 and later)
+- [engine 1.2.1-knead.1](https://github.com/warcraftpuppy-afk/replicad/releases/download/knead-engine-1.2.1-1/Knead-engine-source-1.2.1-knead.1.tar.gz), our build with face editing added (Knead 0.8.0 and later)
+- [engine 1.2.1](https://github.com/warcraftpuppy-afk/replicad/releases/download/engine-1.2.1/Knead-engine-source-1.2.1.tar.gz) (Knead 0.7.1)
 - [engine 1.1.0](https://github.com/warcraftpuppy-afk/replicad/releases/download/engine-1.1.0/Knead-engine-source-1.1.0.tar.gz) (Knead up to 0.7.0)
 
 From 0.7.1 you can replace the engine with your own build: the notices say how.
